@@ -7,7 +7,7 @@ What an appliance uses and costs per week, month and year, and when a more effic
 ?- use_module(library(appliance_cost)).
 ?- energy_kwh(150, 24, Kwh, [duty(40)]), running_cost(Kwh, 0.25, Cost).
 Kwh = 1.44,
-Cost = cost{day:period(1.44,0.36), month:..., week:..., year:period(525.6,131.4)}.
+Cost = cost{day:period(1.44,0.36), month:..., week:period(10.08,2.52), year:period(525.6,131.4)}.
 ```
 
 Every exported predicate is documented in the source with PlDoc. Run the
